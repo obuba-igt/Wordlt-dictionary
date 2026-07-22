@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WordIt Dictionary</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Word Dictionary</h1>
+    <p>Search for any English word</p>
+  </header>
+
+  <main>
+    <form id="searchForm" aria-label="Dictionary search form">
+      <label for="wordInput" style="display:none;">Enter word</label>
+      <input 
+        type="text" 
+        id="wordInput" 
+        placeholder="Type a word..." 
+        aria-label="Search for a word"
+      >
+      <button type="submit" aria-label="Search button">Search</button>
+    </form>
+
+    <section id="results" aria-live="polite">
+      <p class="info">Enter a word above to see the definition.</p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
